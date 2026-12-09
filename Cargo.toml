@@ -12,10 +12,10 @@ members = [
 
 [workspace.package]
 version = "0.6.1"
-authors = ["Saorsa Labs Limited <saorsalabs@gmail.com>", "David Irvine <david@maidsafe.com>"]
+authors = ["Saorsa Labs Ltd <saorsalabs@gmail.com>", "David Irvine <david@saorsalabs.com>"]
 edition = "2021"
 license = "AGPL-3.0"
-repository = "https://github.com/dirvine/saorsa-webrtc"
+repository = "https://github.com/saorsa-labs/saorsa-webrtc"
 
 [workspace.dependencies]
 # Core dependencies

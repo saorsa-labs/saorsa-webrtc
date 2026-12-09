@@ -185,7 +185,7 @@ This is part of the Saorsa project ecosystem. For contribution guidelines, see t
 
 This project is licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
 
-Copyright (C) 2024-2026 Saorsa Labs Limited and David Irvine
+Copyright (C) 2024-2026 Saorsa Labs Ltd
 
 ## Related Projects
 
