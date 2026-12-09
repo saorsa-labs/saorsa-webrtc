@@ -4,7 +4,7 @@ A unified QUIC-native WebRTC implementation over ant-quic transport.
 
 [![Crates.io](https://img.shields.io/crates/v/saorsa-webrtc-core.svg)](https://crates.io/crates/saorsa-webrtc-core)
 [![Documentation](https://docs.rs/saorsa-webrtc-core/badge.svg)](https://docs.rs/saorsa-webrtc-core)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 
 ## Overview
 
@@ -183,9 +183,11 @@ This is part of the Saorsa project ecosystem. For contribution guidelines, see t
 
 ## License
 
-This project is licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
+Licensed under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
 
-Copyright (C) 2024-2026 Saorsa Labs Limited and David Irvine
+Versions published up to and including 0.6.1 were released under AGPL-3.0 and remain available under that licence.
+
+Copyright (C) 2024-2026 Saorsa Labs Ltd
 
 ## Related Projects
 

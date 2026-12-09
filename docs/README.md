@@ -270,7 +270,7 @@ This is part of the Saorsa project ecosystem. For contribution guidelines, see t
 
 ## License
 
-[License information to be added]
+MIT OR Apache-2.0
 
 ## Related Projects
 

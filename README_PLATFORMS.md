@@ -200,7 +200,7 @@ cargo test --workspace -- --nocapture
 
 ## License
 
-AGPL-3.0
+MIT OR Apache-2.0
 
 ## Contributing
 
