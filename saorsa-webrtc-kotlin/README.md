@@ -230,4 +230,4 @@ if (isMockMode) {
 
 ## License
 
-AGPL-3.0
+MIT OR Apache-2.0

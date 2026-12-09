@@ -14,7 +14,7 @@ members = [
 version = "0.6.1"
 authors = ["Saorsa Labs Ltd <saorsalabs@gmail.com>", "David Irvine <david@saorsalabs.com>"]
 edition = "2021"
-license = "AGPL-3.0"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/dirvine/saorsa-webrtc"
 
 [workspace.dependencies]
